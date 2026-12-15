@@ -1,0 +1,16 @@
+# Секреты и ключи — никогда не выкладывать
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials*.json
+
+# Личное
+private/
+*.local.md
+.claude/settings.local.json
+
+# Системный мусор
+.DS_Store
+Thumbs.db
